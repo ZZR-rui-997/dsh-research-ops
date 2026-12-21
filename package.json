@@ -1,0 +1,56 @@
+{
+  "name": "dsh-research-ops",
+  "version": "1.0.0",
+  "description": "Structured fact-finding: check the shared research archive before any multi-track fan-out, delegate with dose-tiered task briefs and output contracts, then verify and archive the conclusions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ZZR-rui-997",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZZR-rui-997/dsh-research-ops.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZZR-rui-997/dsh-research-ops/issues"
+  },
+  "homepage": "https://github.com/ZZR-rui-997/dsh-research-ops#readme",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "cordis",
+    "skill",
+    "research",
+    "fact-finding",
+    "delegation",
+    "archive"
+  ],
+  "main": "./index.js",
+  "icon": "./icon.png",
+  "exports": {
+    ".": "./index.js",
+    "./skills/*": "./skills/*",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "icon.png",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0",
+    "node": ">=22.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
