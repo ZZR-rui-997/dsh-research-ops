@@ -1,6 +1,6 @@
 {
   "name": "dsh-research-ops",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Structured fact-finding: check the shared research archive before any multi-track fan-out, delegate with dose-tiered task briefs and output contracts, then verify and archive the conclusions.",
   "type": "module",
   "license": "MIT",
@@ -42,7 +42,10 @@
     "README.md",
     "README.zh.md",
     "THIRD_PARTY.md",
-    "LICENSE"
+    "LICENSE",
+    "!**/*.pyc",
+    "!**/__pycache__",
+    "!skills/**/assets/case-gallery/**"
   ],
   "engines": {
     "dsh": ">=0.2.2-rc.1 <0.5.0",
